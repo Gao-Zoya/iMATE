@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Environments
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Generated outputs
+results/
+Data/
+*.log
+*.tmp
+*.pkl
+*.npy
+*.npz
+
+# Office/editor temporary files
+~$*
+*.swp
+
+# Keep small reproducibility files
+!CRCdata/
+!CRCdata/CRC_data.csv
+!CRCdata/name_mapping.xlsx
+!examples/
+!examples/*.csv
