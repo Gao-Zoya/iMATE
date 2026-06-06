@@ -1,15 +1,11 @@
 # iMATE
 
-Code for Individualized Metabolite Association Topology Events (iMATE), used in the
-manuscript:
+Code for Individualized Metabolite Association Topology Events (iMATE)
 
 **iMATE: Individualized Metabolite Association Topology Events for Detecting
 Metabolic Remodeling Beyond Abundance in Colorectal Cancer**
 
-iMATE infers a metabolite association network for each sample and extracts node-level
-topological features from the weighted network. The aim is to detect metabolites
-whose disease-associated signal appears in association structure as well as, or
-instead of, marginal abundance.
+IMATE infers metabolite association networks for each sample and extracts node level topological features from the weighted network. Its purpose is to detect metabolites that are also present in the association structure of disease associated signals.
 
 ## Method
 
