@@ -64,7 +64,7 @@ contained 158 samples, including 66 CRC patients and 92 healthy controls, with
     |-- feature_set_classification.py
     |-- make_order_randomization_inputs.py
     |-- PH_PD_PL.py
-    |-- simulation_rcp_imate_p80.py
+    |-- simulation_fused_validation.py
     |-- summarize_order_randomization_results.py
     `-- Analysis_KEGG.ipynb
 ```
